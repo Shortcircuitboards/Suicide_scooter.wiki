@@ -1,4 +1,4 @@
-Welcome to the Suicide_scooter wiki!
+# _**Welcome to the Suicide_scooter wiki!**_
 
 
 Here you will find everything you´ll need to build such a dangerous toy for your own. I´m not responsible if you gonna kill yourself with it :-D
