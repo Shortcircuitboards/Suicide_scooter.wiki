@@ -3,6 +3,8 @@
 
 Here you will find everything you´ll need to build such a dangerous toy for your own. I´m not responsible if you gonna kill yourself with it :-D
 
+***
+
 _**Material List:**_
 - Printed Housing for the Handle
 - Arduino Nano https://cutt.ly/gC3ZU4s
@@ -38,4 +40,5 @@ Just upload the esc_config.ino script to your assembled scooter, connect the Bat
 If you want to change the code, or change different values for your own config, here is the documentation for that: https://cutt.ly/fC8wavK
 
 
-Testing/Troubleshooting:
+_**Testing/Troubleshooting:**_
+***
