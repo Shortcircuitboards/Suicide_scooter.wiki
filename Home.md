@@ -34,7 +34,7 @@ _**Assembly of the Scooter:**_
 ***
 _**Programming the ESC:**_
 
-Just upload the esc_config.ino script to your assembled scooter, connect the Battery and switch it on. Wait till the screen shows you that it´s done (you will hear it by the ready beeping of the ESC, power everything off (disconnect the Battery) and Upload the normal Code --> Done :-)
+Just upload the esc_config.ino script to your assembled scooter, connect the Battery and switch it on. Wait till the screen shows you that it´s done (it will take up to 2 Minutes... The beeping is telling you what it´s doing), power everything off (disconnect the Battery) and Upload the normal Code --> Done :-)
 
 If you want to change the code, or change different values for your own config, here is the documentation for that: https://cutt.ly/fC8wavK
 ***
