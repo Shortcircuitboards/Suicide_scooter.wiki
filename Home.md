@@ -3,8 +3,7 @@
 
 Here you will find everything you´ll need to build such a dangerous toy for your own. I´m not responsible if you gonna kill yourself with it :-D
 
-Material List:
-Needed Parts:
+_**Material List:**_
 - Printed Housing for the Handle
 - Arduino Nano https://cutt.ly/gC3ZU4s
 - 0,96" 128x64 OLED display (You have to adjust the Adress, if you buy the original Adafruit one!)  https://www.banggood.com/custlink/GKmcCJi8Bf
@@ -28,11 +27,11 @@ Needed Parts:
 - Colored LED Stripe for the Underfloor lights (to make that scooter fanzy!!)
 
 
-Assembly of the Controllerhardware:
+_**Assembly of the Controllerhardware:**_
 
-Assembly of the Scooter:
+_**Assembly of the Scooter:**_
 
-**Programming the ESC:**
+_**Programming the ESC:**_
 
 Just upload the esc_config.ino script to your assembled scooter, connect the Battery and switch it on. Wait till the screen shows you that it´s done (you will hear it by the ready beeping of the ESC, power everything off (disconnect the Battery) and Upload the normal Code --> Done :-)
 
