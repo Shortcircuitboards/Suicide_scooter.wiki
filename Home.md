@@ -22,7 +22,6 @@ _**Material List:**_
 - Printed Part for the Break/Rearlight assembly
 - Printed Part for the Frontlight
 - DC/DC Converter with 12V Output https://www.banggood.com/custlink/3GvJWCZ8Ap
-- DC/DC Converter with 5V Output https://www.banggood.com/custlink/3GvJWCZ8Ap
 - Some Capacitors to Buffer the Systemvoltages on the Arduino (to drive it smoother... otherwise it will react to every shit in the onboard voltage system!!)
 - White LED Stripe or/and Power LED https://cutt.ly/AC3L4dA
 - Red LED Stripe 12V https://cutt.ly/oC3LL3e
