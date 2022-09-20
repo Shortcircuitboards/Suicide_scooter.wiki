@@ -30,6 +30,17 @@ _**Material List:**_
 ***
 
 _**Assembly of the Controllerhardware:**_
+![Schematic](https://github.com/Shortcircuitboards/Suicide_scooter/blob/main/images/Schem_Suicidescooter.jpg)
+A0 = Green wire of Thumbthrottle
+A1 = Brakecontact (NC Switch inside the brakelevel)
+A2 = Voltagedivider
+A3 = Currentsensor
+A4 = SDA OLED
+A5 = SCK OLED
+D2 = Button for Light On/Off (NO)
+D9 = Output for relais Brakelight
+D10= Output for relais for Front/Backlight
+
 ***
 _**Assembly of the Scooter:**_
 
