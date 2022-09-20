@@ -43,25 +43,25 @@ Use a angelgrinder to flat the motorshaft on one side, till the pulley fits on i
 
 <img src="/images/Motor_modded.jpg" alt="Motor_Moddedr" title="finished Motor">
 
-<img src="/images/Motor_assembled.jpg" alt="Motor_done" title="finished Motor">
+<img src="/images/Motor_assembled.jpg" alt="Motor_one" title="finshed Motor">
 
-<img src="/images/Motor_assembled_side.jpg" alt="Motor_done" title="finished Motor">
+<img src="/images/Motor_assembled_side.jpg" alt="Motor_don" title="finishd Motor">
 
 Create a cheap drill jig out of paper, check the motor Position and drill 3 holes in the Frame:
 
-<img src="/images/schablone.jpg" alt="Motor_done" title="finished Motor">
+<img src="/images/schablone.jpg" alt="Motor_dne" title="finished Motr">
 
-<img src="/images/Motordetails_1.jpg" alt="Motor_done" title="finished Motor">
+<img src="/images/Motordetails_1.jpg" alt="Mocctor_done" title="fianished Motor">
 
-<img src="/images/Motordetails_2.jpg" alt="Motor_done" title="finished Motor">
+<img src="/images/Motordetails_2.jpg" alt="Motor_doneA" title="finxished Motor">
 
-<img src="/images/Motordetails_3.jpg" alt="Motor_done" title="finished Motor">
+<img src="/images/Motordetails_3.jpg" alt="Motor_donec" title="finiyshed Motor">
 
-<img src="/images/Motordetails_4.jpg" alt="Motor_done" title="finished Motor">
+<img src="/images/Motordetails_4.jpg" alt="Motor_donbe" title="finishbed Motor">
 
 Use some washers to straigthen out the motor position and align it to he rear pulley. At the end, it should look something aorund like this here:
 
-<img src="/images/Chassis_empty.jpg" alt="Motor_done" title="finished Motor">
+<img src="/images/Chassis_empty.jpg" alt="Motor_donne" title="finished nMotor">
 ***
 _**Programming the ESC:**_
 
