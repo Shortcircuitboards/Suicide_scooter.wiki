@@ -35,7 +35,7 @@ _**Assembly of the Scooter:**_
 First of all, get rid of all that trash wich we don´t need anymore, and unscrew the Motor Pulley (left-side winding!!! So turn clockwise to untigthen)
 Disasemble the motor and protect it against the trash the magnets could collect during the work.
 
-![protecte](/images/motor_protected.jpg)
+![Protected motor](https://github.com/Shortcircuitboards/Suicide_scooter/blob/main/images/motor_protected.jpg)
 
 Use a angelgrinder to flat the motorshaft on one side, till the pulley fits on it. I used a c-ring and a spring-washer to fix it. The groving for the c-ring is cuttetd with an metal saw. You can also tighten it with a nut, but you have to cut the windings bevore grinding down the shaft.
 
