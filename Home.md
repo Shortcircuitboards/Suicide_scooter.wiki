@@ -59,7 +59,6 @@ Use a angelgrinder to flat the motorshaft on one side, till the pulley fits on i
 
 ![assembled](https://github.com/Shortcircuitboards/Suicide_scooter/blob/main/images/Motor_assembled_side.jpg)
 
-![assekmbled](https://github.com/Shortcircuitboards/Suicide_scooter/blob/main/images/Motor_assembled_side.jpg)
 
 ![Assembled 1](https://github.com/Shortcircuitboards/Suicide_scooter/blob/main/images/Motordetails_1.jpg)
 
