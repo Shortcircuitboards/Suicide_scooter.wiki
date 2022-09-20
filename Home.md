@@ -39,28 +39,23 @@ Disasemble the motor and protect it against the trash the magnets could collect 
 
 Use a angelgrinder to flat the motorshaft on one side, till the pulley fits on it. I used a c-ring and a spring-washer to fix it. The groving for the c-ring is cuttetd with an metal saw. You can also tighten it with a nut, but you have to cut the windings bevore grinding down the shaft.
 
-<img src="/images/motor_protected.jpg" alt="motor" title="protected_motor">
+![done](https://github.com/Shortcircuitboards/Suicide_scooter/blob/main/images/Motor_modded.jpg)
 
-<img src="/images/Motor_modded.jpg" alt="Motor_Moddedr" title="finished Motor">
+![assembled](https://github.com/Shortcircuitboards/Suicide_scooter/blob/main/images/Motor_assembled_side.jpg)
 
-<img src="/images/Motor_assembled.jpg" alt="Motor_one" title="finshed Motor">
+![assekmbled](https://github.com/Shortcircuitboards/Suicide_scooter/blob/main/images/Motor_assembled_side.jpg)
 
-<img src="/images/Motor_assembled_side.jpg" alt="Motor_don" title="finishd Motor">
+![Assembled 1](https://github.com/Shortcircuitboards/Suicide_scooter/blob/main/images/Motordetails_1.jpg)
 
-Create a cheap drill jig out of paper, check the motor Position and drill 3 holes in the Frame:
+![Assembled 2](https://github.com/Shortcircuitboards/Suicide_scooter/blob/main/images/Motordetails_2.jpg)
 
-<img src="/images/schablone.jpg" alt="Motor_dne" title="finished Motr">
+![Assembled 3](https://github.com/Shortcircuitboards/Suicide_scooter/blob/main/images/Motordetails_3.jpg)
 
-<img src="/images/Motordetails_1.jpg" alt="Mocctor_done" title="fianished Motor">
-
-<img src="/images/Motordetails_2.jpg" alt="Motor_doneA" title="finxished Motor">
-
-<img src="/images/Motordetails_3.jpg" alt="Motor_donec" title="finiyshed Motor">
-
-<img src="/images/Motordetails_4.jpg" alt="Motor_donbe" title="finishbed Motor">
+![Assembled ](https://github.com/Shortcircuitboards/Suicide_scooter/blob/main/images/Motordetails_4.jpg)
 
 Use some washers to straigthen out the motor position and align it to he rear pulley. At the end, it should look something aorund like this here:
 
+![empty_done](https://github.com/Shortcircuitboards/Suicide_scooter/blob/main/images/Chassis_empty.jpg)
 <img src="/images/Chassis_empty.jpg" alt="Motor_donne" title="finished nMotor">
 ***
 _**Programming the ESC:**_
