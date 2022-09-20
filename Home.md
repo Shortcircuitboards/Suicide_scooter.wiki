@@ -35,7 +35,33 @@ _**Assembly of the Scooter:**_
 First of all, get rid of all that trash wich we don´t need anymore, and unscrew the Motor Pulley (left-side winding!!! So turn clockwise to untigthen)
 Disasemble the motor and protect it against the trash the magnets could collect during the work.
 
-<img src="/images/motor_protected.jpg" alt="Motor" title="motor protected">
+<img src="/images/motor_protected.jpg" alt="motor" title="protected_motor">
+
+Use a angelgrinder to flat the motorshaft on one side, till the pulley fits on it. I used a c-ring and a spring-washer to fix it. The groving for the c-ring is cuttetd with an metal saw. You can also tighten it with a nut, but you have to cut the windings bevore grinding down the shaft.
+
+<img src="/images/motor_protected.jpg" alt="motor" title="protected_motor">
+
+<img src="/images/Motor_modded.jpg" alt="Motor_Moddedr" title="finished Motor">
+
+<img src="/images/Motor_assembled.jpg" alt="Motor_done" title="finished Motor">
+
+<img src="/images/Motor_assembled_side.jpg" alt="Motor_done" title="finished Motor">
+
+Create a cheap drill jig out of paper, check the motor Position and drill 3 holes in the Frame:
+
+<img src="/images/schablone.jpg" alt="Motor_done" title="finished Motor">
+
+<img src="/images/Motordetails_1.jpg" alt="Motor_done" title="finished Motor">
+
+<img src="/images/Motordetails_2.jpg" alt="Motor_done" title="finished Motor">
+
+<img src="/images/Motordetails_3.jpg" alt="Motor_done" title="finished Motor">
+
+<img src="/images/Motordetails_4.jpg" alt="Motor_done" title="finished Motor">
+
+Use some washers to straigthen out the motor position and align it to he rear pulley. At the end, it should look something aorund like this here:
+
+<img src="/images/Chassis_empty.jpg" alt="Motor_done" title="finished Motor">
 ***
 _**Programming the ESC:**_
 
