@@ -31,6 +31,11 @@ _**Material List:**_
 _**Assembly of the Controllerhardware:**_
 ***
 _**Assembly of the Scooter:**_
+
+First of all, get rid of all that trash wich we don´t need anymore, and unscrew the Motor Pulley (left-side winding!!! So turn clockwise to untigthen)
+Disasemble the motor and protect it against the trash the magnets could collect during the work.
+
+<img src="/images/motor_protected.jpg" alt="Motor" title="motor protected">
 ***
 _**Programming the ESC:**_
 
