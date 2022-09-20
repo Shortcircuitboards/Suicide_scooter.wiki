@@ -10,6 +10,7 @@ _**Material List:**_
 - Arduino Nano https://cutt.ly/gC3ZU4s
 - 0,96" 128x64 OLED display (You have to adjust the Adress, if you buy the original Adafruit one!)  https://www.banggood.com/custlink/GKmcCJi8Bf
 - 1 Pushbutton
+- Thumbthrottle (since the original one is just a Button....) https://cutt.ly/BVhFjHu
 - Resistors for the Voltagedivider 1,2K and 10K
 - 2 Pulldown resistors for the Switches 100k
 - Currentsensor SCT-013 (100A) https://cutt.ly/hC3ZhM8
