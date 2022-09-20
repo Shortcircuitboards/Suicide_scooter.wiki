@@ -39,6 +39,8 @@ Disasemble the motor and protect it against the trash the magnets could collect 
 
 Use a angelgrinder to flat the motorshaft on one side, till the pulley fits on it. I used a c-ring and a spring-washer to fix it. The groving for the c-ring is cuttetd with an metal saw. You can also tighten it with a nut, but you have to cut the windings bevore grinding down the shaft.
 
+![schablone](https://github.com/Shortcircuitboards/Suicide_scooter/blob/main/images/schablone.jpg)
+
 ![done](https://github.com/Shortcircuitboards/Suicide_scooter/blob/main/images/Motor_modded.jpg)
 
 ![assembled](https://github.com/Shortcircuitboards/Suicide_scooter/blob/main/images/Motor_assembled_side.jpg)
@@ -56,7 +58,20 @@ Use a angelgrinder to flat the motorshaft on one side, till the pulley fits on i
 Use some washers to straigthen out the motor position and align it to he rear pulley. At the end, it should look something aorund like this here:
 
 ![empty_done](https://github.com/Shortcircuitboards/Suicide_scooter/blob/main/images/Chassis_empty.jpg)
-<img src="/images/Chassis_empty.jpg" alt="Motor_donne" title="finished nMotor">
+
+Next step is to wire up the ESC and the motor (check rotation direction bevor glueing all in....), put in the Batterys and wire up the Controller:
+I used a old Networkkable for the wiring of the sensors, and all Connections from the lower side up to the controller.
+
+![elektrik](https://github.com/Shortcircuitboards/Suicide_scooter/blob/main/images/Batteriewanne.jpg)
+
+Use the STL files from the repro to print the Housing for the Controller and the OLED (if you want, you can also print the LED light and the Rearlight)
+
+![Front](https://github.com/Shortcircuitboards/Suicide_scooter/blob/main/images/Scooter_done_front.jpg)
+
+![side](https://github.com/Shortcircuitboards/Suicide_scooter/blob/main/images/Scooter_done_side.jpg)
+
+![rear](https://github.com/Shortcircuitboards/Suicide_scooter/blob/main/images/scooter_rear.jpg)
+
 ***
 _**Programming the ESC:**_
 
