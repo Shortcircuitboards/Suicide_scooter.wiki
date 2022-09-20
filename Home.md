@@ -37,9 +37,11 @@ _**Assembly of the Controllerhardware:**_
  A3 = Currentsensor    
  A4 = SDA OLED    
  A5 = SCK OLED    
- D2 = Button for Light On/Off (NO)    
+ D2 = Button for Light On/Off (NO)
+ D5 = Signal pin of ESC        
  D9 = Output for relais Brakelight    
  D10= Output for relais for Front/Backlight    
+ Red wire of ESC comes to 5V Pin   
 
 ***
 _**Assembly of the Scooter:**_
